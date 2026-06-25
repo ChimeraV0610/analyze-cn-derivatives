@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.env
+.env.*
+*.log
+
+# Runtime outputs and local caches
+outputs/
+work/
+raw/
+cache/
+*-raw-*/
+*yfinance*deps*/
+
+# Databases and generated reports
+*.db
+*.sqlite
+*.sqlite3
+*.md.tmp
+commodity-derivatives-daily-*.md
+yfinance-baseline-brief-*.txt
+agent-sentiment-summary-*.json
+pending-sentiment-batch-*.json
+agent-sentiment-results-template-*.json
+
+# Local/editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

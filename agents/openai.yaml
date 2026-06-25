@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commodity Derivatives Intelligence"
+  short_description: "Agent-native yfinance/Jin10 derivatives news sentiment and forecasts"
+  default_prompt: "Use $analyze-cn-derivatives in AI_SENTIMENT_PROVIDER=agent mode: use yfinance for market/options data, automatically fetch flash/news/calendar data from Jin10 MCP when available, analyze pending sentiment with the host model, submit structured results, generate forecasts, then render a deterministic Markdown daily report with key views first."
